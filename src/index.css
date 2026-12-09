@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    overflow: hidden;
+  }
+}
+
+/* KEJORA v2 Terminal Strict Typography & Zero-Radius Discipline (DESIGN.md) */
+.kejora-terminal {
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "zero" 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.kejora-terminal *,
+.kejora-terminal *::before,
+.kejora-terminal *::after {
+  border-radius: 0px !important;
+  box-shadow: none !important;
+}
+
+.kejora-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "zero" 0;
+}
+
+/* Thin subtle scrollbars for Terminal internal panes */
+.kejora-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.kejora-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.kejora-scroll::-webkit-scrollbar-thumb {
+  background: #2b2b2b;
+}
+.kejora-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4d4d4d;
+}
+
+/* Studio configurator clean scrollbars */
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}

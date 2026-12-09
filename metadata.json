@@ -1,0 +1,8 @@
+{
+  "name": "Studio Tata Letak KEJORA v2 — IDX4 & Quant Lab",
+  "description": "Studio interaktif berbahasa Indonesia untuk mengeksplorasi dan membandingkan tata letak terminal saham BEI KEJORA v2, IDX4 Fundamental Screener, Asymmetric Beta, dan Anchored VPVR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
